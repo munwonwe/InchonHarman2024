@@ -1,4 +1,4 @@
-# Harman Embedded 2024
+# InchonHarman2024 | 하만 임베디드 교육 실습
 
 2024년 하만 임베디드 교육용 ATmega128 및 STM32F411 실습을 모은 저장소입니다. 예제는 디지털 입출력(GPIO), 외부 인터럽트(EXTI), 타이머, 아날로그-디지털 변환(ADC), 직렬 통신(UART)을 다룹니다.
 
@@ -26,7 +26,7 @@
 ## 디렉터리 구조
 
 ```text
-Harman-Embedded-2024/
+InchonHarman2024/
 ├── .gitignore
 ├── README.md
 ├── ATmega128/
@@ -61,7 +61,7 @@ Atmel Studio 솔루션은 다섯 프로젝트를 상대 경로로 참조합니�
 | [InchonHarman2024](https://github.com/munwonwe/InchonHarman2024) | `c85cd478099457337487ad8fb70072f9a38bafa5` | 11 | 70 |
 | [Harman_STM32](https://github.com/munwonwe/Harman_STM32) | `a3af2fba3891fc004cc38251735a0b2b737e3c06` | 4 | 35 |
 
-통합 커밋은 원본 `main` 두 개를 부모로 참조합니다. 따라서 기존 커밋 ID, 작성자, 날짜, 부모 관계를 그대로 조회할 수 있습니다. ATmega128 원본의 [GPL v2 라이선스 파일](ATmega128/LICENSE)과 STM32 소스의 저작권 및 라이선스 헤더를 원래 위치에 보존했습니다. STM32 원본에는 별도 `LICENSE` 파일이 없었습니다.
+기존 `InchonHarman2024` 저장소에 `Harman_STM32` 실습을 통합했습니다. 통합 커밋은 두 저장소의 통합 전 `main`을 부모로 참조합니다. 따라서 기존 커밋 ID, 작성자, 날짜, 부모 관계를 그대로 조회할 수 있습니다. ATmega128 원본의 [GPL v2 라이선스 파일](ATmega128/LICENSE)과 STM32 소스의 저작권 및 라이선스 헤더를 원래 위치에 보존했습니다. STM32 원본에는 별도 `LICENSE` 파일이 없었습니다.
 
 ## 검증 결과
 
