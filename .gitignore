@@ -1,0 +1,19 @@
+# IDE workspaces and caches
+.vs/
+.metadata/
+.settings/
+*.atsuo
+
+# Generated build outputs (previously tracked files stay tracked)
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.eep
+*.lss
+*.map
+*.srec
